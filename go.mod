@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/wrpnng instead.
 module github.com/xmidt-org/wrpnng
 
 go 1.26.0
